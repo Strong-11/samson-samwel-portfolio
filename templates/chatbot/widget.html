@@ -1,0 +1,73 @@
+<!-- AI Chatbot Widget -->
+<div class="chatbot-widget" id="chatbotWidget">
+    <!-- Chat Button -->
+    <button class="chatbot-button" id="chatbotButton" aria-label="Open chat assistant">
+        <i class="fas fa-robot"></i>
+        <!-- <span class="chatbot-button-text">SamsonAI</span> -->
+    </button>
+    
+    <!-- Chat Window -->
+    <div class="chatbot-window" id="chatbotWindow">
+        <div class="chatbot-header">
+            <div class="chatbot-header-info">
+                <i class="fas fa-robot robot-icon"></i>
+                <div>
+                    <h5 class="head">SamsonAI Assistant</h5>
+                    <span class="online-status">
+                        <span class="status-dot"></span> Online
+                    </span>
+                </div>
+            </div>
+            <div class="chatbot-header-actions">
+                <button class="minimize-btn" id="minimizeChat" aria-label="Minimize chat">
+                    <i class="fas fa-minus"></i>
+                </button>
+                <button class="close-btn" id="closeChat" aria-label="Close chat">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="chatbot-messages" id="chatMessages">
+            <!-- Welcome Message -->
+            <div class="message bot-message">
+                <div class="message-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="message-content">
+                    <p>👋 Hello! I'm SamsonAI, Samson's virtual assistant. I can help you learn about:</p>
+                    <ul>
+                        <li>Samson's skills & experience</li>
+                        <li>Web development services</li>
+                        <li>Project inquiries</li>
+                        <li>Contact information</li>
+                    </ul>
+                    <p>What would you like to know?</p>
+                    <small class="message-time">Just now</small>
+                </div>
+            </div>
+        </div>
+        
+        <div class="chatbot-input-area">
+            <!-- <div class="suggested-questions" id="suggestedQuestions">
+                <button class="suggested-q">What services do you offer?</button>
+                <button class="suggested-q">What's your experience?</button>
+                <button class="suggested-q">How can I contact Samson?</button>
+            </div> -->
+            <div class="input-wrapper">
+                <input type="text" 
+                       id="chatInput" 
+                       placeholder="Type your message here..." 
+                       autocomplete="off">
+                <button id="sendMessage" aria-label="Send message">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+            <div class="typing-indicator" id="typingIndicator">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </div>
+</div>

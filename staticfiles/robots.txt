@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /static/admin/
+Sitemap: https://samsonsamwel.com/sitemap.xml

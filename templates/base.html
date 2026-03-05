@@ -1,0 +1,428 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags - SEO Optimized -->
+    <title>{% block title %}Samson Samwel | Django & Web Application Developer in Tanzania {% endblock %}</title>
+    <meta name="description" content="{% block description %}Samson Samwel is a professional web application developer based in Dar es Salaam, Tanzania. Specializing in Django, Python, responsive websites, and mobile app development. 2+ years experience in custom digital solutions.{% endblock %}">
+    <meta name="keywords" content="Samson Samwel, web developer Tanzania, Django developer Tanzania, web application developer, mobile app developer Dar es Salaam, Python developer Tanzania, freelance web developer, custom software development, responsive web design, e-commerce development Tanzania">
+    <meta name="author" content="Samson Samwel">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta name="revisit-after" content="7 days">
+    <meta name="language" content="English">
+    <meta name="geo.region" content="TZ">
+    <meta name="geo.placename" content="Dar es Salaam">
+    <meta name="geo.position" content="-6.7924;39.2083">
+    <meta name="ICBM" content="-6.7924, 39.2083">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://{% if request.get_host %}{{ request.get_host }}{% else %}samsonsamwel.com{% endif %}{{ request.path }}">
+    
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://{{ request.get_host }}{{ request.path }}">
+    <meta property="og:title" content="Samson Samwel - Professional Web Application Developer Tanzania">
+    <meta property="og:description" content="Expert web application developer specializing in Django, Python, and mobile apps. Based in Dar es Salaam, Tanzania. 5+ years experience.">
+    <meta property="og:image" content="{% static 'images/profile.png' %}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="Samson Samwel Portfolio">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Samson Samwel - Web Application Developer Tanzania">
+    <meta name="twitter:description" content="Professional web developer specializing in Django & mobile app development. Get custom digital solutions for your business.">
+    <meta name="twitter:image" content="{% static 'images/logo.jpg' %}">
+    <meta name="twitter:creator" content="@samsonsamwel">
+    <meta name="twitter:site" content="@samsonsamwel">
+    
+    <!-- Additional Meta Tags for SEO -->
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#3498db">
+    
+    <!-- Favicon with multiple sizes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
+    <link rel="icon" type="image/png" sizes="192x192" href="{% static 'images/logo.jpg' %}">
+    <link rel="icon" type="image/png" sizes="96x96" href="{% static 'images/logo.jpg' %}">
+    <link rel="icon" type="image/png" sizes="32x32" href="{% static 'images/logo.jpg' %}">
+    <link rel="icon" type="image/png" sizes="16x16" href="{% static 'images/logo.jpg' %}">
+    <link rel="apple-touch-icon" sizes="180x180" href="{% static 'images/logo.jpg' %}">
+    <link rel="manifest" href="{% static 'manifest.json' %}">
+    <link href="{% static 'css/chatbot.css' %}" rel="stylesheet">
+    
+    <!-- JSON-LD Structured Data - Person -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Samson Samwel",
+        "jobTitle": "Web Application Developer",
+        "url": "https://{{ request.get_host }}",
+        "email": "samsonsamwel077@gmail.com",
+        "telephone": "+255623113346",
+        "image": "{% static 'images/profile.png' %}",
+        "description": "Professional web application developer with 5+ years experience in Django, Python, and mobile app development.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Dar es Salaam",
+            "addressRegion": "Dar es Salaam",
+            "addressCountry": "TZ"
+        },
+        "sameAs": [
+            "https://github.com/Strong11Strong11",
+            "https://linkedin.com/in/samsonsamwel",
+            "https://twitter.com/samsonsamwel",
+            "https://facebook.com/samsonsamwel"
+        ],
+        "worksFor": {
+            "@type": "Organization",
+            "name": "Self-Employed"
+        },
+        "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Mzumbe University"
+        },
+        "birthPlace": {
+            "@type": "Place",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Dar es Salaam",
+                "addressCountry": "TZ"
+            }
+        }
+    }
+    </script>
+    
+    <!-- JSON-LD Structured Data - Local Business -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Samson Samwel Web Development Services",
+        "image": "{% static 'images/profile.png' %}",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Dar es Salaam",
+            "addressRegion": "Dar es Salaam",
+            "addressCountry": "TZ"
+        },
+        "priceRange": "$$",
+        "telephone": "+255623113346",
+        "email": "samsonsamwel077@gmail.com",
+        "openingHours": "Mo-Fr 09:00-18:00",
+        "sameAs": [
+            "https://github.com/Strong11Strong11",
+            "https://linkedin.com/in/samsonsamwel",
+            "https://twitter.com/samsonsamwel"
+        ],
+        "description": "Professional web development services in Dar es Salaam, Tanzania. Specializing in Django, Python, and mobile applications."
+    }
+    </script>
+    
+    <!-- Breadcrumb Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [{
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://{{ request.get_host }}/"
+        },{
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://{{ request.get_host }}/about/"
+        }]
+    }
+    </script>
+    
+    <!-- Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
+    
+    <!-- Preload critical resources -->
+    <link rel="preload" href="{% static 'css/style.css' %}" as="style">
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="visually-hidden-focusable">Skip to main content</a>
+    
+    <!-- Page Loading Spinner-->
+    <div id="page-loader" class="page-loader">
+        <div class="loading-container">
+            <div class="dot-wave-spinner">
+                <div></div>
+                <div></div>
+                <div></div>
+                <div></div>
+            </div>
+            <div class="loading-text">Loading Samson Samwel Portfolio...</div>
+        </div>
+    </div>
+    
+    <!-- Toast Notifications Container -->
+    <div class="notification-container">
+        {% if messages %}
+            {% for message in messages %}
+                <div class="toast-notification {{ message.tags }}" data-id="{{ forloop.counter }}">
+                    <div class="toast-header">
+                        <div class="toast-icon">
+                            {% if message.tags == 'success' %}
+                                <i class="fas fa-check"></i>
+                            {% elif message.tags == 'error' %}
+                                <i class="fas fa-exclamation"></i>
+                            {% elif message.tags == 'warning' %}
+                                <i class="fas fa-exclamation-triangle"></i>
+                            {% else %}
+                                <i class="fas fa-info-circle"></i>
+                            {% endif %}
+                        </div>
+                        <h6 class="toast-title">
+                            {% if message.tags == 'success' %}
+                                Success!
+                            {% elif message.tags == 'error' %}
+                                Error!
+                            {% elif message.tags == 'warning' %}
+                                Warning!
+                            {% else %}
+                                Information
+                            {% endif %}
+                        </h6>
+                        <button class="toast-close" onclick="removeToast('{{ forloop.counter }}')">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    </div>
+                    <div class="toast-body">
+                        {{ message }}
+                    </div>
+                    <div class="toast-progress"></div>
+                </div>
+            {% endfor %}
+        {% endif %}
+    </div>
+    
+    <!-- Top Navbar with Social Media Marquee - SEO Friendly -->
+    <div class="top-navbar visible" aria-label="Contact and social media information">
+        <div class="container">
+            <div class="marquee-wrapper">
+                <div class="marquee-content">
+                    <!-- Social Media Group -->
+                    <div class="social-icons-group">
+                        <a href="https://linkedin.com/in/samson-samwel/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                            <i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+                        </a>
+                        <a href="https://github.com/Strong11Strong11" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+                            <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                        </a>
+                        <a href="https://wa.me/255623113346?text=Hello%20Samson,%20I%20would%20like%20to%20learn%20more%20about%20your%20development%20services" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Contact">
+                            <i class="fab fa-whatsapp" aria-hidden="true"></i> WhatsApp
+                        </a>
+                        <a href="https://facebook.com/samsonsamwel" target="_blank" rel="noopener noreferrer" aria-label="Facebook Profile">
+                            <i class="fab fa-facebook-f" aria-hidden="true"></i> Facebook
+                        </a>
+                        <a href="https://instagram.com/samsonsamwel" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile">
+                            <i class="fab fa-instagram" aria-hidden="true"></i> Instagram
+                        </a>
+                        <a href="mailto:samsonsamwel077@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email address">
+                            <i class="fas fa-envelope" aria-hidden="true"></i> samsonsamwel077@gmail.com
+                        </a>
+                        <a href="tel:+255623113346" target="_blank" rel="noopener noreferrer" aria-label="Phone number">
+                            <i class="fas fa-phone-alt" aria-hidden="true"></i> +255 623 113 346
+                        </a>
+                        <a href="" rel="noopener noreferrer" aria-label="Support availability">
+                            <i class="fas fa-clock" aria-hidden="true"></i> 24/7 Support
+                        </a>
+                    </div>
+                    
+                    <!-- Contact Information Group - SEO Keywords Rich -->
+                    <!-- <div class="content-group">
+                        <span aria-label="Email address">
+                            <i class="fas fa-envelope" aria-hidden="true"></i> samsonsamwel077@gmail.com
+                        </span>
+                        <span aria-label="Phone number">
+                            <i class="fas fa-phone-alt" aria-hidden="true"></i> +255 623 113 346
+                        </span>
+                        <span aria-label="Location">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i> Dar es Salaam, Tanzania
+                        </span>
+                        <span aria-label="Experience">
+                            <i class="fas fa-briefcase" aria-hidden="true"></i> 2+ Years Experience
+                        </span>
+                        <span aria-label="Support availability">
+                            <i class="fas fa-clock" aria-hidden="true"></i> 24/7 Support
+                        </span>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Main Navigation - Semantic HTML -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top main-navbar" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand" href="{% url 'home' %}" aria-label="Samson Samwel Portfolio Homepage">
+                <!-- <span id="navbar-name">Samson Portfolio</span> -->
+                <img src="{% static 'images/logo.jpg'%}" class="logo">
+                <span class="visually-hidden">Portfolio</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon default-icon"></span>
+                <span class="close-icon d-none">
+                    <i class="fas fa-times" aria-hidden="true"></i>
+                </span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'home' %}" {% if request.path == '/' %}aria-current="page"{% endif %}>Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'about' %}" {% if '/about' in request.path %}aria-current="page"{% endif %}>About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'services' %}" {% if '/services' in request.path %}aria-current="page"{% endif %}>Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'projects' %}" {% if '/projects' in request.path %}aria-current="page"{% endif %}>Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% url 'contact' %}" {% if '/contact' in request.path %}aria-current="page"{% endif %}>Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Main content -->
+    <main id="main-content" style="padding-top: 100px;" class="mb-0">
+        {% block content %}
+        {% endblock %}
+    </main>
+    
+    <!-- Footer -->
+    <footer class="bg-dark text-light" aria-label="Footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="row">
+                    <!-- Quick Links Column -->
+                    <div class="col-lg-4 col-md-6 footer-column">
+                        <h4 class="footer-title">Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="{% url 'home' %}"><i class="fas fa-arrow-right" aria-hidden="true"></i> Home</a></li>
+                            <li><a href="{% url 'about' %}"><i class="fas fa-arrow-right" aria-hidden="true"></i> About Samson</a></li>
+                            <li><a href="{% url 'services' %}"><i class="fas fa-arrow-right" aria-hidden="true"></i> Web Development Services</a></li>
+                            <li><a href="{% url 'projects' %}"><i class="fas fa-arrow-right" aria-hidden="true"></i> Portfolio Projects</a></li>
+                            <li><a href="{% url 'contact' %}"><i class="fas fa-arrow-right" aria-hidden="true"></i> Hire Me</a></li>
+                        </ul>
+                        <div class="mt-4">
+                            <h5 class="mb-3" style="color: rgba(255, 255, 255, 0.9);">Connect with me:</h5>
+                            <div class="social-links">
+                                <a href="https://linkedin.com/in/samsonsamwel" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                    <i class="fab fa-linkedin" aria-hidden="true"></i>
+                                </a>
+                                <a href="https://github.com/Strong11Strong11" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                    <i class="fab fa-github" aria-hidden="true"></i>
+                                </a>
+                                <a href="https://wa.me/255623113346?text=Hello%20Samson,%20I%20would%20like%20to%20hire%20you%20for%20web%20development" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                                    <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                                </a>
+                                <a href="https://instagram.com/sams_developer/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                    <i class="fab fa-instagram" aria-hidden="true"></i>
+                                </a>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Services Column - SEO Keywords -->
+                    <div class="col-lg-4 col-md-6 footer-column">
+                        <h4 class="footer-title">Professional Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="{% url 'services' %}"><i class="fas fa-arrow-right" aria-hidden="true"></i> Django Web Development</a></li>
+                            <li><a href="{% url 'services' %}"><i class="fas fa-arrow-right" aria-hidden="true"></i> Python Application Development</a></li>
+                            <li><a href="{% url 'services' %}"><i class="fas fa-arrow-right" aria-hidden="true"></i> Mobile App Development</a></li>
+                            <li><a href="{% url 'services' %}"><i class="fas fa-arrow-right" aria-hidden="true"></i> E-commerce Solutions</a></li>
+                            <li><a href="{% url 'services' %}"><i class="fas fa-arrow-right" aria-hidden="true"></i> Database Design & Management</a></li>
+                            <li><a href="{% url 'services' %}"><i class="fas fa-arrow-right" aria-hidden="true"></i> API Development & Integration</a></li>
+                            <li><a href="{% url 'services' %}"><i class="fas fa-arrow-right" aria-hidden="true"></i> Cloud Deployment Services</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Contact Information Column -->
+                    <div class="col-lg-4 col-md-12 footer-column">
+                        <h4 class="footer-title">Contact Information</h4>
+                        <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 25px;">Looking for a professional Web App developer in Tanzania? Get in touch for your project needs.</p>
+                        
+                        <div class="contact-info">
+                            <i class="fas fa-envelope" aria-hidden="true"></i>
+                            <div>
+                                <p><strong>Email:</strong> samsonsamwel077@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info">
+                            <i class="fas fa-phone" aria-hidden="true"></i>
+                            <div>
+                                <p><strong>Phone/WhatsApp:</strong> (+255) 623 113 346</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info">
+                            <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                            <div>
+                                <p><strong>Location:</strong> Dar es Salaam, Tanzania</p>
+                                <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem;">Serving clients worldwide</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Footer Bottom with Copyright -->
+            <div class="footer-bottom text-center">
+                <p class="mb-0">&copy; {% now "Y" %} <span id="footer-name">Samson Samwel</span> - Professional Web Application Developer in Tanzania. All rights reserved.</p>
+                <p class="mt-2 small mb-0" style="color: rgba(255,255,255,0.6);">
+                    <a href="" class="text-white-50">Privacy Policy</a> | 
+                    <a href="" class="text-white-50">Terms of Service</a> | 
+                    <a href="" class="text-white-50">Sitemap</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scroll to Top Button -->
+    <a href="#" class="scroll-to-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </a>
+    
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/255623113346?text=Hello%20Samson,%20I%20found%20your%20portfolio%20and%20I'm%20interested%20in%20your%20web%20development%20services" 
+       id="whatsapp-button" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+        <div class="whatsapp-tooltip">Chat with me on WhatsApp!</div>
+    </a>
+    <!-- Add before closing body tag -->
+    {% include 'chatbot/widget.html' %}
+    <script src="{% static 'js/chatbot.js' %}"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script defer src="{% static 'js/scripts.js' %}"></script>
+</body>
+</html>

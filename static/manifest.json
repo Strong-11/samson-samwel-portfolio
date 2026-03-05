@@ -1,0 +1,21 @@
+{
+  "name": "Samson Samwel - Professional Web Developer Tanzania",
+  "short_name": "Samson Dev",
+  "description": "Expert Django and web application developer based in Dar es Salaam, Tanzania",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3498db",
+  "icons": [
+    {
+      "src": "/static/images/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/images/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
