@@ -41,6 +41,8 @@ body {
   color: var(--text-color);
   background-color: var(--white-color);
   overflow-x: hidden;
+  background-attachment: fixed;
+  box-sizing: border-box;
 }
 
 /* ===== TYPOGRAPHY ===== */
@@ -84,9 +86,18 @@ h1, h2, h3, h4, h5, h6 {
 
 /* ===== NAVIGATION ===== */
 .navbar-brand {
-  font-weight: 700;
+  font-weight: 500;
   font-size: 1.5rem;
   color: var(--text-color) !important;
+}
+
+.logo{
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 1px solid var(--black-color);
+  box-shadow: var(--shadow-lg);
+  transition: all 0.3s ease;
 }
 
 .navbar-nav .nav-link {
@@ -252,6 +263,11 @@ h1, h2, h3, h4, h5, h6 {
   .marquee-content {
     animation: marquee 25s linear infinite;
   }
+  .navbar-brand {
+    font-weight: 100;
+    font-size: 0.5rem;
+    color: var(--text-color) !important;
+  }
 }
 
 @media (max-width: 768px) {
@@ -279,12 +295,26 @@ h1, h2, h3, h4, h5, h6 {
   .marquee-content {
     animation: marquee 20s linear infinite;
   }
+  
+  .navbar-brand {
+    font-weight: 100;
+    font-size: 0.5rem;
+    color: var(--text-color) !important;
+  }
+  .logo{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid var(--black-color);
+  box-shadow: var(--shadow-lg);
+  transition: all 0.3s ease;
+}
 }
 
 @media (max-width: 576px) {
   .social-icons-group a span,
   .social-icons-group span span {
-    display: none; /* Hide text on very small screens */
+    display: none;
   }
   
   .social-icons-group a,
@@ -301,6 +331,11 @@ h1, h2, h3, h4, h5, h6 {
   .marquee-wrapper::before,
   .marquee-wrapper::after {
     width: 30px;
+  }
+  .navbar-brand {
+    font-weight: 100;
+    font-size: 0.5rem;
+    color: var(--text-color) !important;
   }
 }
 
@@ -374,6 +409,7 @@ button, .btn-view:hover {
   display: flex;
   align-items: center;
   overflow: hidden;
+  top: -12px;
 }
 
 /* Background Carousel */
@@ -1153,7 +1189,7 @@ footer {
 
 @media (max-width: 576px) {
   .navbar-brand {
-      font-size: 1.25rem;
+      font-size: 1rem;
   }
   
   .hero-section {

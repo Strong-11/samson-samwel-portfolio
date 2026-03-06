@@ -1,1 +1,1 @@
-web: gunicorn portfolio.wsgi
+web: gunicorn portifolio.wsgi:application
